@@ -1,4 +1,4 @@
-[Open-CSConnection](cmdlets-list#Open-CSConnection), [ConvertTo-EncryptedPassword](cmdlets-list#ConvertTo-EncryptedPassword), [Add-CSClassifications](cmdlets-list#ConvertTo-EncryptedPassword), [Add-CSFolder](cmdlets-list#Add-CSFolder), [Add-CSProjectWorkspace](cmdlets-list#Add-CSProjectWorkspace), [Add-CSRMClassification](cmdlets-list#Add-CSRMClassification), [Add-CSUser](cmdlets-list#Add-CSUser), [Remove-CSUser](cmdlets-list#Remove-CSUser), [Remove-CSNode](cmdlets-list#Remove-CSNode)
+[Open-CSConnection](cmdlets-list#open-csconnection), [ConvertTo-EncryptedPassword](cmdlets-list#convertto-encryptedpassword), [Add-CSClassifications](cmdlets-list#add-csclassifications), [Add-CSFolder](cmdlets-list#add-csfolder), [Add-CSProjectWorkspace](cmdlets-list#add-csprojectworkspace), [Add-CSRMClassification](cmdlets-list#add-csrmclassification), [Add-CSUser](cmdlets-list#add-csuser), [Remove-CSUser](cmdlets-list#remove-csuser), [Remove-CSNode](cmdlets-list#remove-csnode)
 
 ### Open-CSConnection
 Simple Content Server based login, no OTDS or single sign-in support.
