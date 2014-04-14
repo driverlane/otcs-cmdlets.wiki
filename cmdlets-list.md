@@ -1,12 +1,4 @@
-Open-CSConnection
-ConvertTo-EncryptedPassword
-Add-CSClassifications
-Add-CSFolder
-Add-CSProjectWorkspace
-Add-CSRMClassification
-Add-CSUser
-Remove-CSUser
-Remove-CSNode
+[Open-CSConnection](cmdlets-list#Open-CSConnection), [ConvertTo-EncryptedPassword](cmdlets-list#ConvertTo-EncryptedPassword), [Add-CSClassifications](cmdlets-list#ConvertTo-EncryptedPassword), [Add-CSFolder](cmdlets-list#Add-CSFolder), [Add-CSProjectWorkspace](cmdlets-list#Add-CSProjectWorkspace), [Add-CSRMClassification](cmdlets-list#Add-CSRMClassification), [Add-CSUser](cmdlets-list#Add-CSUser), [Remove-CSUser](cmdlets-list#Remove-CSUser), [Remove-CSNode](cmdlets-list#Remove-CSNode)
 
 ### Open-CSConnection
 Simple Content Server based login, no OTDS or single sign-in support.
