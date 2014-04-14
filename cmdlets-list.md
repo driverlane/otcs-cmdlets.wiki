@@ -6,7 +6,7 @@ Simple Content Server based login, no OTDS or single sign-in support.
 Parameters:
 - Username **mandatory**
 - Password **mandatory**
-- ServicesDirectory, e.g. http://server.domain/cws/ **mandatory**
+- ServicesDirectory **mandatory**, e.g. http://server.domain/cws/ 
 
 ### Add-CSFolder
 Creates a folder. Just support for naming at the moment.
