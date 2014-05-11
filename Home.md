@@ -1,9 +1,9 @@
 [cmdlets list](./cmdlets-list)
 
-## Version history
+### Version history
 Well prior to this i was crap at tracking this stuff, so here goes...
 
-## 1.0.2  
+**1.0.2**  
 Added the following:
 * Add-CSPhysItem
 * Add-CSPhysContainer
