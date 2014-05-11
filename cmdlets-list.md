@@ -1,7 +1,7 @@
 [Open-CSConnection](cmdlets-list#open-csconnection), [ConvertTo-EncryptedPassword](cmdlets-list#convertto-encryptedpassword), [Add-CSFolder](cmdlets-list#add-csfolder), [Add-CSProjectWorkspace](cmdlets-list#add-csprojectworkspace), [Remove-CSNode](cmdlets-list#remove-csnode)  
 **Users and groups**  
 [Add-CSUser](cmdlets-list#add-csuser), [Remove-CSUser](cmdlets-list#remove-csuser)  
-**Classifications  **  
+**Classifications**  
 [Add-CSClassifications](cmdlets-list#add-csclassifications)  
 **Records Management**  
 [Add-CSRMClassification](cmdlets-list#add-csrmclassification), [Set-CSFinaliseRecord](cmdlets-list#set-csfinaliserecord)  
