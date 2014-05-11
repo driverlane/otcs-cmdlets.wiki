@@ -6,7 +6,7 @@
 **Records Management**  
 [Add-CSRMClassification](cmdlets-list#add-csrmclassification), [Set-CSFinaliseRecord](cmdlets-list#set-csfinaliserecord)  
 **Physical Objects**  
-[Add-CSPhysItem](cmdlets-list#add-csphysitem), [Add-CSPhysContainer](cmdlets-list#set-add-csphyscontainer), [Add-CSPhysBox](cmdlets-list#add-csphysbox), [Set-CSPhysObjToBox](cmdlets-list#set-csphysobjtobox) 
+[Add-CSPhysItem](cmdlets-list#add-csphysitem), [Add-CSPhysContainer](cmdlets-list#add-csphyscontainer), [Add-CSPhysBox](cmdlets-list#add-csphysbox), [Set-CSPhysObjToBox](cmdlets-list#set-csphysobjtobox) 
 
 Parameters are optional unless mandatory is specified.
 
@@ -93,7 +93,7 @@ Adds a physical item.
 Parameters:
 - Name **mandatory** string
 - ParentID **mandatory** integer
-- PhysicalItemSubType **mandatory** integer, the ID number of the physical item type created inthe physical items workspace
+- PhysicalItemSubType **mandatory** integer, the ID number of the physical item type created in the physical items workspace
 - HomeLocation  **mandatory** string
 - Description string
 - UniqueID string
@@ -116,7 +116,7 @@ Adds a physical container.
 Parameters:
 - Name **mandatory** string
 - ParentID **mandatory** integer
-- PhysicalItemSubType **mandatory** integer, the ID number of the physical item type created inthe physical items workspace
+- PhysicalItemSubType **mandatory** integer, the ID number of the physical item type created in the physical items workspace
 - HomeLocation  **mandatory** string
 - Description string
 - UniqueID string
@@ -139,7 +139,7 @@ Adds a physical box.
 Parameters:
 - Name **mandatory** string
 - ParentID **mandatory** integer
-- PhysicalItemSubType **mandatory** integer, the ID number of the physical item type created inthe physical items workspace
+- PhysicalItemSubType **mandatory** integer, the ID number of the physical item type created in the physical items workspace
 - HomeLocation  **mandatory** string
 - Description string
 - UniqueID string
