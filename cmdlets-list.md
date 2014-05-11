@@ -1,4 +1,12 @@
-[Open-CSConnection](cmdlets-list#open-csconnection), [ConvertTo-EncryptedPassword](cmdlets-list#convertto-encryptedpassword), [Add-CSClassifications](cmdlets-list#add-csclassifications), [Add-CSFolder](cmdlets-list#add-csfolder), [Add-CSProjectWorkspace](cmdlets-list#add-csprojectworkspace), [Add-CSRMClassification](cmdlets-list#add-csrmclassification), [Add-CSUser](cmdlets-list#add-csuser), [Remove-CSUser](cmdlets-list#remove-csuser), [Remove-CSNode](cmdlets-list#remove-csnode), [Set-CSFinaliseRecord](cmdlets-list#set-csfinaliserecord), [Set-CSPhysObjToBox](cmdlets-list#set-csphysobjtobox) 
+[Open-CSConnection](cmdlets-list#open-csconnection), [ConvertTo-EncryptedPassword](cmdlets-list#convertto-encryptedpassword), [Add-CSFolder](cmdlets-list#add-csfolder), [Add-CSProjectWorkspace](cmdlets-list#add-csprojectworkspace), [Remove-CSNode](cmdlets-list#remove-csnode)  
+**Users and groups**  
+[Add-CSUser](cmdlets-list#add-csuser), [Remove-CSUser](cmdlets-list#remove-csuser)  
+**Classifications  **  
+[Add-CSClassifications](cmdlets-list#add-csclassifications)  
+**Records Management**  
+[Add-CSRMClassification](cmdlets-list#add-csrmclassification), [Set-CSFinaliseRecord](cmdlets-list#set-csfinaliserecord)  
+**Physical Objects**  
+[Add-CSPhysItem](cmdlets-list#add-csphysitem), [Add-CSPhysContainer](cmdlets-list#set-add-csphyscontainer), [Add-CSPhysBox](cmdlets-list#add-csphysbox), [Set-CSPhysObjToBox](cmdlets-list#set-csphysobjtobox) 
 
 Parameters are optional unless mandatory is specified.
 
@@ -78,6 +86,75 @@ Finalises a classified item.
 
 Parameters:
 - NodeID **mandatory** integer  
+
+### Add-CSPhysItem
+Adds a physical item.
+
+Parameters:
+- Name **mandatory** string
+- ParentID **mandatory** integer
+- PhysicalItemSubType **mandatory** integer, the ID number of the physical item type created inthe physical items workspace
+- HomeLocation  **mandatory** string
+- Description string
+- UniqueID string
+- Keywords string
+- LocatorType string
+- RefRate string
+- OffsiteStorageID string
+- ClientName string
+- TemporaryID string
+- LabelType string
+- ClientID integer
+- NumberOfCopies integer
+- NumberOfLabels integer
+- NumberOfItems integer
+- GenerateLabel boolean 
+
+### Add-CSPhysContainer
+Adds a physical container.
+
+Parameters:
+- Name **mandatory** string
+- ParentID **mandatory** integer
+- PhysicalItemSubType **mandatory** integer, the ID number of the physical item type created inthe physical items workspace
+- HomeLocation  **mandatory** string
+- Description string
+- UniqueID string
+- Keywords string
+- LocatorType string
+- RefRate string
+- OffsiteStorageID string
+- ClientName string
+- TemporaryID string
+- LabelType string
+- ClientID integer
+- NumberOfCopies integer
+- NumberOfLabels integer
+- NumberOfItems integer
+- GenerateLabel boolean 
+
+### Add-CSPhysBox
+Adds a physical box.
+
+Parameters:
+- Name **mandatory** string
+- ParentID **mandatory** integer
+- PhysicalItemSubType **mandatory** integer, the ID number of the physical item type created inthe physical items workspace
+- HomeLocation  **mandatory** string
+- Description string
+- UniqueID string
+- Keywords string
+- LocatorType string
+- RefRate string
+- OffsiteStorageID string
+- ClientName string
+- TemporaryID string
+- LabelType string
+- ClientID integer
+- NumberOfCopies integer
+- NumberOfLabels integer
+- NumberOfItems integer
+- GenerateLabel boolean 
 
 ### Set-CSPhysObjToBox
 Adds a physical object to a box, use the update parameters to apply the box details to the item.
