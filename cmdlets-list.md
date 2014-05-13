@@ -80,6 +80,7 @@ Adds an RM classification to the specified item.
 Parameters:
 - NodeID **mandatory** integer
 - RMClassificationID **mandatory** integer
+- Recurse switch, will apply the classification to all children object
 
 ### Set-CSFinaliseRecord
 Finalises a classified item.
