@@ -11,7 +11,11 @@ This way, if you're using a data set input, you can pipe the output to a text fi
 
 ### Errors
 
-If it's an error in the begin or end processing methods throw a terminating error. If it's an error in the process record area output the log message first and then write the error. Don't throw terminating errors in the process record area as someone may be piping a data set to the cmdlet and that will cancel processing of the remaining data. An example for an add/create cmdlet:
+If it's an error in the begin or end processing methods throw a terminating error. 
+
+If it's an error in the process record area output the log message first and then write the error. Don't throw terminating errors in the process record area as someone may be piping a data set to the cmdlet and that will cancel processing of the remaining data.
+
+An example for an add/create cmdlet:
 ```
 String message = String.Format("{0} - item NOT created. ERROR: {1}", Name, e.Message);
 WriteObject(message);
