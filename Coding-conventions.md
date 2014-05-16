@@ -1,6 +1,6 @@
 ### Output  
 
-If it's an add/create type cmdlet, output the new id number, as an integer, so it can be piped into other commands. I don't want to output the node, as i'd prefer to keep it to relatively primitive data types at the command line.
+If it's an add/create type cmdlet, output the new id number as an integer, so it can be piped into other commands. I don't want to output the node, as i'd prefer to keep it to relatively primitive data types at the command line.
 
 If it's an update/delete type cmdlet, output the id number as the first element in a string that shows the status, e.g. 
 ```
