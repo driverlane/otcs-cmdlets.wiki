@@ -6,19 +6,15 @@ Info on piping the output of a CSV to a cmdlet [here](http://technet.microsoft.c
 If you're going to add your own cmdlets, please look at the [conventions](./Coding-conventions)
 
 ### Version history
-Well prior to this i was crap at tracking this stuff, so here goes...
 
 **1.0.4**  
-Added the following:
-* Add-CSDocument
+* Added Add-CSDocument
 
 **1.0.3**  
-Added the following:
-* Recursion on Add-CSRMClassification
+* Added recursion on Add-CSRMClassification
 
 **1.0.2**  
-Added the following:
-* Add-CSPhysItem
-* Add-CSPhysContainer
-* Add-CSPhysBox
-* Added unit testing to support these and other functions that had been added on the fly
+* Added Add-CSPhysItem
+* Added Add-CSPhysContainer
+* Added Add-CSPhysBox
+* Added some more system tests
