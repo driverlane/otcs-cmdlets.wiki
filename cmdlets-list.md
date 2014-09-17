@@ -1,10 +1,10 @@
-**Connections**
+**Connections**  
 [Open-CSConnection](cmdlets-list#open-csconnection), [ConvertTo-EncryptedPassword](cmdlets-list#convertto-encryptedpassword)
 
-**Core Objects**
+**Core Objects**  
 [Add-CSFolder](cmdlets-list#add-csfolder), [Add-CSDocument](cmdlets-list#add-csdocument), [Remove-CSNode](cmdlets-list#remove-csnode)  
 
-**Collaboration Objects**
+**Collaboration Objects**  
 [Add-CSProjectWorkspace](cmdlets-list#add-csprojectworkspace)
 
 **Users and groups**  
