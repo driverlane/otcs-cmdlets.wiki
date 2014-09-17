@@ -8,6 +8,10 @@ If you're going to add your own cmdlets, please look at the [conventions](./Codi
 ### Version history
 Well prior to this i was crap at tracking this stuff, so here goes...
 
+**1.0.4**  
+Added the following:
+* Add-CSDocument
+
 **1.0.3**  
 Added the following:
 * Recursion on Add-CSRMClassification
