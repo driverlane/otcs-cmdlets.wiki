@@ -1,15 +1,21 @@
 **Connections**
 [Open-CSConnection](cmdlets-list#open-csconnection), [ConvertTo-EncryptedPassword](cmdlets-list#convertto-encryptedpassword)
+
 **Core Objects**
 [Add-CSFolder](cmdlets-list#add-csfolder), [Add-CSDocument](cmdlets-list#add-csdocument), [Remove-CSNode](cmdlets-list#remove-csnode)  
+
 **Collaboration Objects**
 [Add-CSProjectWorkspace](cmdlets-list#add-csprojectworkspace)
+
 **Users and groups**  
 [Add-CSUser](cmdlets-list#add-csuser), [Remove-CSUser](cmdlets-list#remove-csuser)  
+
 **Classifications**  
 [Add-CSClassifications](cmdlets-list#add-csclassifications)  
+
 **Records Management**  
 [Add-CSRMClassification](cmdlets-list#add-csrmclassification), [Set-CSFinaliseRecord](cmdlets-list#set-csfinaliserecord)  
+
 **Physical Objects**  
 [Add-CSPhysItem](cmdlets-list#add-csphysitem), [Add-CSPhysContainer](cmdlets-list#add-csphyscontainer), [Add-CSPhysBox](cmdlets-list#add-csphysbox), [Set-CSPhysObjToBox](cmdlets-list#set-csphysobjtobox) 
 
