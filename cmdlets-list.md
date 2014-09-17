@@ -38,9 +38,9 @@ Parameters:
 Uploads a document.
 
 Parameters:
-- **ParentID**** *mandatory* integer - the folder where the object will be created
-- **Name**** *mandatory* string - the name of the new document
-- **Document**** *mandatory* string - path to the document to be added
+- **ParentID** *mandatory* integer - the folder where the object will be created
+- **Name** *mandatory* string - the name of the new document
+- **Document** *mandatory* string - path to the document to be added
 
 ### Add-CSProjectWorkspace
 Creates a project workspace.
@@ -48,7 +48,7 @@ Creates a project workspace.
 Parameters:
 - **Name** *mandatory* string - the name of the project workspace
 - **ParentID** *mandatory* integer - the folder where the object will be created
-- **TemplateID *optional* integer - a template or example project workspace that should be used to configure the new workspace. This will copy participants and contents of the nominated workspace (currently there's an issue copying from a project template object, copying from project workspace objects works).
+- **TemplateID** *optional* integer - a template or example project workspace that should be used to configure the new workspace. This will copy participants and contents of the nominated workspace (currently there's an issue copying from a project template object, copying from project workspace objects works).
 
 ### Add-CSUser
 Creates a user
@@ -112,7 +112,7 @@ Parameters:
 - **Name** *mandatory* string - the name of the new item
 - **ParentID** *mandatory* integer - the ID of the folder where the object will be created
 - **PhysicalItemSubType** *mandatory* integer - the ID number of the physical item type created in the physical items workspace
-- **HomeLocation ** *mandatory* string - the home location of the new object
+- **HomeLocation** *mandatory* string - the home location of the new object
 - **Description** *optional* string - the description of the new object
 - **UniqueID** *optional* string - the UniqueID of the new object - this may be set via the object type definition, so check whether you really want to set this
 - **Keywords** *optional* string - any keywords for the new object
@@ -135,7 +135,7 @@ Parameters:
 - **Name** *mandatory* string - the name of the new item
 - **ParentID** *mandatory* integer - the ID of the folder where the object will be created
 - **PhysicalItemSubType** *mandatory* integer - the ID number of the physical item type created in the physical items workspace
-- **HomeLocation ** *mandatory* string - the home location of the new object
+- **HomeLocation** *mandatory* string - the home location of the new object
 - **Description** *optional* string - the description of the new object
 - **UniqueID** *optional* string - the UniqueID of the new object - this may be set via the object type definition, so check whether you really want to set this
 - **Keywords** *optional* string - any keywords for the new object
@@ -158,7 +158,7 @@ Parameters:
 - **Name** *mandatory* string - the name of the new item
 - **ParentID** *mandatory* integer - the ID of the folder where the object will be created
 - **PhysicalItemSubType** *mandatory* integer - the ID number of the physical item type created in the physical items workspace
-- **HomeLocation ** *mandatory* string - the home location of the new object
+- **HomeLocation** *mandatory* string - the home location of the new object
 - **Description** *optional* string - the description of the new object
 - **UniqueID** *optional* string - the UniqueID of the new object - this may be set via the object type definition, so check whether you really want to set this
 - **Keywords** *optional* string - any keywords for the new object
