@@ -19,175 +19,173 @@
 **Physical Objects**  
 [Add-CSPhysItem](cmdlets-list#add-csphysitem), [Add-CSPhysContainer](cmdlets-list#add-csphyscontainer), [Add-CSPhysBox](cmdlets-list#add-csphysbox), [Set-CSPhysObjToBox](cmdlets-list#set-csphysobjtobox) 
 
-Parameters are optional unless mandatory is specified.
-
 ### Open-CSConnection
 Simple Content Server based login, no OTDS or single sign-in support.
 
 Parameters:
-- Username **mandatory** string
-- Password **mandatory** string
-- ServicesDirectory **mandatory** string, e.g. http://server.domain/cws/ 
+- **Username** *mandatory* string - the login name for the user
+- **Password** *mandatory* string - the users password
+- **ServicesDirectory** *mandatory* string - URL for the SOAP web services e.g. http://server.domain/cws/, http://server.domain/les-services/ 
 
 ### Add-CSFolder
 Creates a folder.
 
 Parameters:
-- Name **mandatory** string
-- ParentID **mandatory** integer
+- **Name** *mandatory* string - the name of the folder
+- **ParentID** *mandatory* integer - the folder where the object will be created
 
 ### Add-CSDocument
 Uploads a document.
 
 Parameters:
-- Name **mandatory** string
-- ParentID **mandatory** integer
-- Document **mandatory** string - path to the document to upload
+- **ParentID**** *mandatory* integer - the folder where the object will be created
+- **Name**** *mandatory* string - the name of the new document
+- **Document**** *mandatory* string - path to the document to be added
 
 ### Add-CSProjectWorkspace
 Creates a project workspace.
 
 Parameters:
-- Name **mandatory** string
-- ParentID **mandatory** integer
-- TemplateID integer
+- **Name** *mandatory* string - the name of the project workspace
+- **ParentID** *mandatory* integer - the folder where the object will be created
+- **TemplateID *optional* integer - a template or example project workspace that should be used to configure the new workspace. This will copy participants and contents of the nominated workspace (currently there's an issue copying from a project template object, copying from project workspace objects works).
 
 ### Add-CSUser
 Creates a user
 
 Parameters:
-- Login **mandatory** string
-- DepartmentGroupID **mandatory** integer, 1001 is DefaultGroup
-- Password string
-- FirstName string
-- MiddleName string
-- LastName string
-- Email string
-- Fax string
-- OfficeLocation string
-- Phone string
-- Title string  
-- LoginEnabled boolean  
-- PublicAccessEnabled boolean  
-- CreateUpdateUsers boolean  
-- CreateUpdateGroups boolean  
-- CanAdministerUsers boolean  
-- CanAdministerSystem boolean 
+- **Login** *mandatory* string - login for the new user
+- **DepartmentGroupID** *mandatory* integer - ID of the department group for the new user, 1001 is DefaultGroup
+- **Password** *optional* string - password for the new user
+- **FirstName** *optional* string - first name of the new user
+- **MiddleName** *optional* string - middle name of the new user
+- **LastName** *optional* string - last name of the new user
+- **Email** *optional* string - email address of the new user
+- **Fax** *optional* string - fax number for the new user (who stil uses faxes?)
+- **OfficeLocation** *optional* string - name of the new user's office location
+- **Phone** *optional* string - phone number for the new user
+- **Title** *optional* string - title for the new user
+- **LoginEnabled** *optional* boolean - whether the new user's login is enabled
+- **PublicAccessEnabled** *optional* boolean - whether the new user's login has public access enabled
+- **CreateUpdateUsers** *optional* boolean - whether the new user's login has public create user access enabled
+- **CreateUpdateGroups** *optional* boolean - whether the new user's login has create group access enabled
+- **CanAdministerUsers** *optional* boolean - whether the new user's login has administer users access enabled
+- **CanAdministerSystem** *optional* boolean - whether the new user's login has system administration access enabled
  
 ### Remove-CSUser
 Deletes a user. Can't find a disable function in the API.
 
 Parameters:
-- UserID **mandatory** integer
+- **UserID** *mandatory* integer - the ID of the user
 
 ### Remove-CSNode
 Deletes most Content Server objects
 
 Parameters:
-- NodeID **mandatory** integer
+- **NodeID** *mandatory* integer - the ID of the object to delete
 
 ### Add-CSClassifications
 Adds the specified list of classification IDs to the specified item.
 
 Parameters:
-- NodeID **mandatory** integer
-- ClassificationIDs **mandatory** array of integers, e.g. -ClassificationIDs @(123456,234567,345678)
+- **NodeID** *mandatory* integer - the ID of the object having the classifications added
+- **ClassificationIDs** *mandatory* array of integers - The classifications to be added. Use PowerShell array format e.g. -ClassificationIDs @(123456,234567,345678)
 
 ### Add-CSRMClassification
 Adds an RM classification to the specified item.
 
 Parameters:
-- NodeID **mandatory** integer
-- RMClassificationID **mandatory** integer
-- Recurse switch, will apply the classification to all children object
+- **NodeID** *mandatory* integer - the ID of the object having the RM classification added
+- **RMClassificationID** *mandatory* integer - the ID of the RM classification to be added
+- **Recurse** switch - whether this change is also applied to all children objects of the item updated
 
 ### Set-CSFinaliseRecord
 Finalises a classified item.
 
 Parameters:
-- NodeID **mandatory** integer  
+- **NodeID** *mandatory* integer - the ID of the item to be finalised
 
 ### Add-CSPhysItem
 Adds a physical item.
 
 Parameters:
-- Name **mandatory** string
-- ParentID **mandatory** integer
-- PhysicalItemSubType **mandatory** integer, the ID number of the physical item type created in the physical items workspace
-- HomeLocation  **mandatory** string
-- Description string
-- UniqueID string
-- Keywords string
-- LocatorType string
-- RefRate string
-- OffsiteStorageID string
-- ClientName string
-- TemporaryID string
-- LabelType string
-- ClientID integer
-- NumberOfCopies integer
-- NumberOfLabels integer
-- NumberOfItems integer
-- GenerateLabel boolean 
+- **Name** *mandatory* string - the name of the new item
+- **ParentID** *mandatory* integer - the ID of the folder where the object will be created
+- **PhysicalItemSubType** *mandatory* integer - the ID number of the physical item type created in the physical items workspace
+- **HomeLocation ** *mandatory* string - the home location of the new object
+- **Description** *optional* string - the description of the new object
+- **UniqueID** *optional* string - the UniqueID of the new object - this may be set via the object type definition, so check whether you really want to set this
+- **Keywords** *optional* string - any keywords for the new object
+- **LocatorType** *optional* string - the locator type of the new object
+- **RefRate** *optional* string - the reference rate of the new object
+- **OffsiteStorageID** *optional* string - the offsite storage ID of the new object
+- **ClientName** *optional* string - the client name of the new object
+- **TemporaryID** *optional* string - the temporary ID of the new object
+- **LabelType** *optional* string - the label type of the new object to be generated
+- **ClientID** *optional* integer - the client ID of the new object
+- **NumberOfCopies** *optional* integer - the number of copies of the new object to be generated, check if this is supported on the type you're creating
+- **NumberOfLabels** *optional* integer - the number of labels of the new object to be created
+- **NumberOfItems** *optional* integer - the number of items based on the new object to be generated
+- **GenerateLabel** *optional* boolean  - whether a label should be generated for the new object (works with LabelType and NumberOfLabels)
 
 ### Add-CSPhysContainer
 Adds a physical container.
 
 Parameters:
-- Name **mandatory** string
-- ParentID **mandatory** integer
-- PhysicalItemSubType **mandatory** integer, the ID number of the physical item type created in the physical items workspace
-- HomeLocation  **mandatory** string
-- Description string
-- UniqueID string
-- Keywords string
-- LocatorType string
-- RefRate string
-- OffsiteStorageID string
-- ClientName string
-- TemporaryID string
-- LabelType string
-- ClientID integer
-- NumberOfCopies integer
-- NumberOfLabels integer
-- NumberOfItems integer
-- GenerateLabel boolean 
+- **Name** *mandatory* string - the name of the new item
+- **ParentID** *mandatory* integer - the ID of the folder where the object will be created
+- **PhysicalItemSubType** *mandatory* integer - the ID number of the physical item type created in the physical items workspace
+- **HomeLocation ** *mandatory* string - the home location of the new object
+- **Description** *optional* string - the description of the new object
+- **UniqueID** *optional* string - the UniqueID of the new object - this may be set via the object type definition, so check whether you really want to set this
+- **Keywords** *optional* string - any keywords for the new object
+- **LocatorType** *optional* string - the locator type of the new object
+- **RefRate** *optional* string - the reference rate of the new object
+- **OffsiteStorageID** *optional* string - the offsite storage ID of the new object
+- **ClientName** *optional* string - the client name of the new object
+- **TemporaryID** *optional* string - the temporary ID of the new object
+- **LabelType** *optional* string - the label type of the new object to be generated
+- **ClientID** *optional* integer - the client ID of the new object
+- **NumberOfCopies** *optional* integer - the number of copies of the new object to be generated, check if this is supported on the type you're creating
+- **NumberOfLabels** *optional* integer - the number of labels of the new object to be created
+- **NumberOfItems** *optional* integer - the number of items based on the new object to be generated
+- **GenerateLabel** *optional* boolean  - whether a label should be generated for the new object (works with LabelType and NumberOfLabels)
 
 ### Add-CSPhysBox
 Adds a physical box.
 
 Parameters:
-- Name **mandatory** string
-- ParentID **mandatory** integer
-- PhysicalItemSubType **mandatory** integer, the ID number of the physical item type created in the physical items workspace
-- HomeLocation  **mandatory** string
-- Description string
-- UniqueID string
-- Keywords string
-- LocatorType string
-- RefRate string
-- OffsiteStorageID string
-- ClientName string
-- TemporaryID string
-- LabelType string
-- ClientID integer
-- NumberOfCopies integer
-- NumberOfLabels integer
-- NumberOfItems integer
-- GenerateLabel boolean 
+- **Name** *mandatory* string - the name of the new item
+- **ParentID** *mandatory* integer - the ID of the folder where the object will be created
+- **PhysicalItemSubType** *mandatory* integer - the ID number of the physical item type created in the physical items workspace
+- **HomeLocation ** *mandatory* string - the home location of the new object
+- **Description** *optional* string - the description of the new object
+- **UniqueID** *optional* string - the UniqueID of the new object - this may be set via the object type definition, so check whether you really want to set this
+- **Keywords** *optional* string - any keywords for the new object
+- **LocatorType** *optional* string - the locator type of the new object
+- **RefRate** *optional* string - the reference rate of the new object
+- **OffsiteStorageID** *optional* string - the offsite storage ID of the new object
+- **ClientName** *optional* string - the client name of the new object
+- **TemporaryID** *optional* string - the temporary ID of the new object
+- **LabelType** *optional* string - the label type of the new object to be generated
+- **ClientID** *optional* integer - the client ID of the new object
+- **NumberOfCopies** *optional* integer - the number of copies of the new object to be generated, check if this is supported on the type you're creating
+- **NumberOfLabels** *optional* integer - the number of labels of the new object to be created
+- **NumberOfItems** *optional* integer - the number of items based on the new object to be generated
+- **GenerateLabel** *optional* boolean  - whether a label should be generated for the new object (works with LabelType and NumberOfLabels)
 
 ### Set-CSPhysObjToBox
 Adds a physical object to a box, use the update parameters to apply the box details to the item.
 
 Parameters:
-- ItemID **mandatory** integer  
-- BoxID **mandatory** integer  
-- UpdateLocation boolean  
-- UpdateRSI boolean  
-- UpdateStatus boolean  
+- **ItemID** *mandatory* integer - the ID of the item to be added to the box 
+- **BoxID** *mandatory* integer - the ID of the box where the item is being added
+- **UpdateLocation** *optional* boolean - whether the location of the item being added is updated to that of the box
+- **UpdateRSI** *optional* boolean - whether the RSI of the item being added is updated to that of the box
+- **UpdateStatus** *optional* boolean - whether the status of the item being added is updated to that of the box
 
 ### ConvertTo-EncryptedPassword
 Outputs an encrypted version of a password when you want to store your password in a script
 
 Parameters:
-- Password **mandatory** string
+- **Password** *mandatory* string - the password to be encrypted
