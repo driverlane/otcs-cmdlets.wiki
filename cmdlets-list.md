@@ -1,4 +1,9 @@
-[Open-CSConnection](cmdlets-list#open-csconnection), [ConvertTo-EncryptedPassword](cmdlets-list#convertto-encryptedpassword), [Add-CSFolder](cmdlets-list#add-csfolder), [Add-CSProjectWorkspace](cmdlets-list#add-csprojectworkspace), [Remove-CSNode](cmdlets-list#remove-csnode)  
+**Connections**
+[Open-CSConnection](cmdlets-list#open-csconnection), [ConvertTo-EncryptedPassword](cmdlets-list#convertto-encryptedpassword)
+**Core Objects**
+[Add-CSFolder](cmdlets-list#add-csfolder), [Add-CSDocument](cmdlets-list#add-csdocument), [Remove-CSNode](cmdlets-list#remove-csnode)  
+**Collaboration Objects**
+[Add-CSProjectWorkspace](cmdlets-list#add-csprojectworkspace)
 **Users and groups**  
 [Add-CSUser](cmdlets-list#add-csuser), [Remove-CSUser](cmdlets-list#remove-csuser)  
 **Classifications**  
@@ -24,6 +29,14 @@ Creates a folder. Just support for naming at the moment.
 Parameters:
 - Name **mandatory** string
 - ParentID **mandatory** integer
+
+### Add-CSDocument
+Creates a document. Just support for naming at the moment.
+
+Parameters:
+- Name **mandatory** string
+- ParentID **mandatory** integer
+- Document **mandatory** string - path to the document to upload
 
 ### Add-CSProjectWorkspace
 Creates a project workspace.
