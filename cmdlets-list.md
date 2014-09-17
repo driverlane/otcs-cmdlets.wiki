@@ -30,14 +30,14 @@ Parameters:
 - ServicesDirectory **mandatory** string, e.g. http://server.domain/cws/ 
 
 ### Add-CSFolder
-Creates a folder. Just support for naming at the moment.
+Creates a folder.
 
 Parameters:
 - Name **mandatory** string
 - ParentID **mandatory** integer
 
 ### Add-CSDocument
-Creates a document. Just support for naming at the moment.
+Uploads a document.
 
 Parameters:
 - Name **mandatory** string
