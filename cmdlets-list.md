@@ -73,7 +73,7 @@ Parameters:
 - **CanAdministerSystem** *optional* boolean - whether the new user's login has system administration access enabled
  
 ### Remove-CSUser
-Deletes a user. Can't find a disable function in the API.
+Deletes a user. Can't find a disable function in the API. Can also be used to delete groups.
 
 Parameters:
 - **UserID** *mandatory* integer - the ID of the user
