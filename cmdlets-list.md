@@ -19,6 +19,9 @@
 **Physical Objects**  
 [Add-CSPhysItem](cmdlets-list#add-csphysitem), [Add-CSPhysContainer](cmdlets-list#add-csphyscontainer), [Add-CSPhysBox](cmdlets-list#add-csphysbox), [Set-CSPhysObjToBox](cmdlets-list#set-csphysobjtobox) 
 
+**Template Workspaces**  
+[Add-CSBinder](cmdlets-list#add-csbinder), [Add-CSCase](cmdlets-list#add-cscase)
+
 ### Open-CSConnections
 Opens connections to both the SOAP and REST APIs. Use this one where possible as you don't need to know which cmdlet uses which API. Uses Content Server authentication. No OTDS or single sign-in support.  
 
@@ -206,6 +209,24 @@ Parameters:
 - **UpdateLocation** *optional* boolean - whether the location of the item being added is updated to that of the box
 - **UpdateRSI** *optional* boolean - whether the RSI of the item being added is updated to that of the box
 - **UpdateStatus** *optional* boolean - whether the status of the item being added is updated to that of the box
+
+### Add-CSBinder
+Creates a template workspaces binder object.
+
+Parameters:
+- **TemplateID** *mandatory* integer - the ID of the binder template 
+- **ParentID** *mandatory* integer - the ID of the container where the binder will be created
+- **ClassificationID** *mandatory* integer - the ID of the classification object on the binder template  
+- **Name** *mandatory* string - the name of the binder to be created
+
+### Add-CSCase
+Creates a template workspaces case object.
+
+Parameters:
+- **TemplateID** *mandatory* integer - the ID of the case template 
+- **ParentID** *mandatory* integer - the ID of the container where the case will be created
+- **ClassificationID** *mandatory* integer - the ID of the classification object on the casetemplate  
+- **Name** *mandatory* string - the name of the case to be created
 
 ### ConvertTo-EncryptedPassword
 Outputs an encrypted version of a password when you want to store your password in a script
