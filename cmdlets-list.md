@@ -206,6 +206,8 @@ Parameters:
 ### Set-CSPhysObjToBox
 Adds a physical object to a box, use the update parameters to apply the box details to the item.
 
+**Uses the REST API**
+
 Parameters:
 - **ItemID** *mandatory* integer - the ID of the item to be added to the box 
 - **BoxID** *mandatory* integer - the ID of the box where the item is being added
@@ -215,6 +217,8 @@ Parameters:
 
 ### Add-CSBinder
 Creates a template workspaces binder object.
+
+**Uses the REST API**
 
 Parameters:
 - **TemplateID** *mandatory* integer - the ID of the binder template 
