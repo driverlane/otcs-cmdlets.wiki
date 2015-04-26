@@ -8,7 +8,7 @@
 [Add-CSProjectWorkspace](cmdlets-list#add-csprojectworkspace)
 
 **Users and groups**  
-[Add-CSUser](cmdlets-list#add-csuser), [Add-CSGroup](cmdlets-list#add-csgroup), [Remove-CSUser](cmdlets-list#remove-csuser), [Get-CSUserIDByLogin](cmdlets-list#get-csuseridbylogin)  
+[Add-CSUser](cmdlets-list#add-csuser), [Add-CSGroup](cmdlets-list#add-csgroup), [Remove-CSMember](cmdlets-list#remove-csmember), [Get-CSUserIDByLogin](cmdlets-list#get-csuseridbylogin)  
 
 **Permissions**  
 [Get-CSPermissions](cmdlets-list#get-cspermissions), [Set-CSOwner](cmdlets-list#set-csowner), [Set-CSOwnerGroup](cmdlets-list#set-csownergroup), [Set-CSPublicAccess](cmdlets-list#set-cspublicaccess), [Set-CSAssignedAccess](cmdlets-list#set-csassignedaccess), [Remove-CSAssignedAccess](cmdlets-list#remove-csassignedaccess)  
@@ -111,11 +111,11 @@ Parameters:
 - **Name** *mandatory* string - name for the new group
 - **LeaderID** *optional* integer - user ID for the group leader
 
-### Remove-CSUser
-Deletes a user. Can't find a disable function in the API. Can also be used to delete groups.
+### Remove-CSMember
+Deletes a user or group.
 
 Parameters:
-- **UserID** *mandatory* integer - the ID of the user
+- **MemberID** *mandatory* integer - the ID of the user or group to be deleted
 
 ### Get-CSUserIDByLogin
 Returns the user ID for the specified login
