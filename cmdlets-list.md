@@ -10,6 +10,9 @@
 **Users and groups**  
 [Add-CSUser](cmdlets-list#add-csuser), [Remove-CSUser](cmdlets-list#remove-csuser)  
 
+**Permissions**  
+[Get-CSPermissions](cmdlets-list#get-cspermissions), [Set-CSOwner](cmdlets-list#set-csowner), [Set-CSOwnerGroup](cmdlets-list#set-csownergroup), [Set-CSPublicAccess](cmdlets-list#set-cspublicaccess), [Set-CSAssignedAccess](cmdlets-list#set-csassignedaccess), [Remove-CSAssignedAccess](cmdlets-list#remove-csassignedaccess)  
+
 **Classifications**  
 [Add-CSClassifications](cmdlets-list#add-csclassifications)  
 
@@ -212,6 +215,69 @@ Parameters:
 - **UpdateLocation** *optional* boolean - whether the location of the item being added is updated to that of the box
 - **UpdateRSI** *optional* boolean - whether the RSI of the item being added is updated to that of the box
 - **UpdateStatus** *optional* boolean - whether the status of the item being added is updated to that of the box
+
+### Get-CSPermissions
+Returns a CSV list of permissions for the role or user/group. If the role, user or group has no permissions it will return 'No permissions'. If the user or group is not assigned it will return 'Not assigned'.
+
+Parameters:
+- **NodeID** *mandatory* - the item to check for permissions
+- **Role** *mandatory* - the permissions role to be returned, one of Owner, OwnerGroup, PublicAccess or ACL
+- **UserID** *optional* - the id of the user or group to check in the ACL permissions
+
+### Set-CSOwner
+Sets the user and/or permissions for the node owner.  
+
+Parameters:
+- **NodeID** *mandatory* - the item to have a new owner
+- **UserID** *optional* - the id of the owner
+- **Permissions** *optional* string - array of permissions to be set
+- **Recurse** *optional* switch - whether this change is also applied to the children of the object
+
+Permissions should be an array of strings from the following
+
+* See  
+* SeeContents  
+* Modify  
+* EditAttributes  
+* AddItems  
+* Reserve  
+* DeleteVersions  
+* Delete  
+* EditPermissions  
+
+### Set-CSOwnerGroup
+Sets the user and/or permissions for the node owner.
+
+Parameters:
+- **NodeID** *mandatory* - the item to have a new owner group
+- **GroupID** *optional* - the id of the group
+- **Permissions** *optional* string - array of permissions to be set
+- **Recurse** *optional* switch - whether this change is also applied to the children of the object
+
+### Set-CSPublicAccess
+Sets the permissions for the public access role.
+
+Parameters:
+- **NodeID** *mandatory* - the item to have a new owner group
+- **Permissions** *optional* string - array of permissions to be set
+- **Recurse** *optional* switch - whether this change is also applied to the children of the object
+
+### Set-CSAssignedAccess
+Adds a user or group and/or updates the permissions for assigned access on a node.
+
+Parameters:
+- **NodeID** *mandatory* - the item to have a new owner group
+- **UserID** *optional* - the id of the user or group
+- **Permissions** *optional* string - array of permissions to be set
+- **Recurse** *optional* switch - whether this change is also applied to the children of the object
+
+### Remove-CSAssignedAccess
+Removes a user or group from the assigned access on a node.
+
+Parameters:
+- **NodeID** *mandatory* - the item to have a new owner group
+- **UserID** *optional* - the id of the user or group
+- **Recurse** *optional* switch - whether this change is also applied to the children of the object
 
 ### Add-CSBinder
 Creates a template workspaces binder object.
