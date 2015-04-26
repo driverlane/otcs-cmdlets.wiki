@@ -73,14 +73,14 @@ Parameters:
 - **Document** *mandatory* string - path to the document to be added
 
 ### Add-CSProjectWorkspace
-Creates a project workspace.
+Creates a project workspace. If using an existing workspace, not a template, this will also copy participants and contents of the nominated workspace.
 
 Parameters:
 - **Name** *mandatory* string - the name of the project workspace
 - **ParentID** *mandatory* integer - the folder where the object will be created
-- **TemplateID** *optional* integer - a template or example project workspace that should be used to configure the new workspace. This will copy participants and contents of the nominated workspace. 
+- **TemplateID** *optional* integer - the project template or standard project workspace used to create the new project workspace  
 
-Currently there's a bug when copying from a project template object. Copying from a project workspace object works.
+Currently copying from a project template doesn't work. Copying from a project workspace works.
 
 ### Add-CSUser
 Creates a user
@@ -246,7 +246,7 @@ Permissions should be an array of strings from the following
 * EditPermissions  
 
 ### Set-CSOwnerGroup
-Sets the user and/or permissions for the node owner.
+Sets the group and/or permissions for the node owner group.
 
 Parameters:
 - **NodeID** *mandatory* - the item to have a new owner group
@@ -263,7 +263,7 @@ Parameters:
 - **Recurse** *optional* switch - whether this change is also applied to the children of the object
 
 ### Set-CSAssignedAccess
-Adds a user or group and/or updates the permissions for assigned access on a node.
+Sets a user or group and/or their permissions for assigned access on a node.
 
 Parameters:
 - **NodeID** *mandatory* - the item to have a new owner group
