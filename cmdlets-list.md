@@ -1,5 +1,5 @@
 **Connections**  
-[Open-CSConnection](cmdlets-list#open-csconnection), [ConvertTo-EncryptedPassword](cmdlets-list#convertto-encryptedpassword)
+[Open-CSConnections](cmdlets-list#open-csconnections), [Open-CSConnectionSOAP](cmdlets-list#open-csconnectionsoap), [Open-CSConnectionREST](cmdlets-list#open-csconnectionrest), [ConvertTo-EncryptedPassword](cmdlets-list#convertto-encryptedpassword)
 
 **Core Objects**  
 [Add-CSFolder](cmdlets-list#add-csfolder), [Add-CSDocument](cmdlets-list#add-csdocument), [Remove-CSNode](cmdlets-list#remove-csnode)  
@@ -19,8 +19,29 @@
 **Physical Objects**  
 [Add-CSPhysItem](cmdlets-list#add-csphysitem), [Add-CSPhysContainer](cmdlets-list#add-csphyscontainer), [Add-CSPhysBox](cmdlets-list#add-csphysbox), [Set-CSPhysObjToBox](cmdlets-list#set-csphysobjtobox) 
 
-### Open-CSConnection
-Simple Content Server based login, no OTDS or single sign-in support.
+### Open-CSConnections
+Opens connections to both the SOAP and REST APIs. Use this one where possible as you don't need to know which cmdlet uses which API. Uses Content Server authentication. No OTDS or single sign-in support.  
+
+Parameters:
+- **Username** *mandatory* string - the login name for the user  
+- **Password** *mandatory* string - the users password  
+- **ServicesDirectory** *mandatory* string - URL for the SOAP web services e.g. http://server.domain/cws/, http://server.domain/les-services/  
+- **Url** *mandatory* string - URL for the REST web services e.g. http://server.domain/otcs/cs.exe/api/v1/ 
+
+### Open-CSConnectionSOAP
+Opens a connection to the SOAP API. Will not be able to run cmdlets that rely on the REST API. No OTDS or single sign-in support.  
+
+Cmdlets that use the REST API are noted in the cmdlet documentation. 
+
+Parameters:
+- **Username** *mandatory* string - the login name for the user
+- **Password** *mandatory* string - the users password
+- **ServicesDirectory** *mandatory* string - URL for the SOAP web services e.g. http://server.domain/cws/, http://server.domain/les-services/ 
+
+### Open-CSConnectionREST
+Opens a connection to the REST API. Will not be able to run cmdlets that rely on the SOAP API. No OTDS or single sign-in support.  
+
+Cmdlets that use the REST API are noted in the cmdlet documentation. 
 
 Parameters:
 - **Username** *mandatory* string - the login name for the user
@@ -48,7 +69,9 @@ Creates a project workspace.
 Parameters:
 - **Name** *mandatory* string - the name of the project workspace
 - **ParentID** *mandatory* integer - the folder where the object will be created
-- **TemplateID** *optional* integer - a template or example project workspace that should be used to configure the new workspace. This will copy participants and contents of the nominated workspace (currently there's an issue copying from a project template object, copying from project workspace objects works).
+- **TemplateID** *optional* integer - a template or example project workspace that should be used to configure the new workspace. This will copy participants and contents of the nominated workspace. 
+
+Currently there's a bug when copying from a project template object. Copying from a project workspace object works.
 
 ### Add-CSUser
 Creates a user
