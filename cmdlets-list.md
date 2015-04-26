@@ -22,6 +22,9 @@
 **Template Workspaces**  
 [Add-CSBinder](cmdlets-list#add-csbinder), [Add-CSCase](cmdlets-list#add-cscase)
 
+**Renditions**  
+[Add-CSRendition](cmdlets-list#add-csrendition)
+
 ### Open-CSConnections
 Opens connections to both the SOAP and REST APIs. Use this one where possible as you don't need to know which cmdlet uses which API. Uses Content Server authentication. No OTDS or single sign-in support.  
 
@@ -227,6 +230,15 @@ Parameters:
 - **ParentID** *mandatory* integer - the ID of the container where the case will be created
 - **ClassificationID** *mandatory* integer - the ID of the classification object on the casetemplate  
 - **Name** *mandatory* string - the name of the case to be created
+
+### Add-CSRendition
+Uploads a document as a rendition of a version.
+
+Parameters:
+- **NodeID** *mandatory* integer - the ID of the node where the rendition is added
+- **Version** *mandatory* integer - the version number where the rendition is added
+- **Type** *mandatory* string - the rendition type name
+- **Document** *mandatory* string - path to the document to be added as a rendition
 
 ### ConvertTo-EncryptedPassword
 Outputs an encrypted version of a password when you want to store your password in a script
