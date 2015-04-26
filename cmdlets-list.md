@@ -8,7 +8,7 @@
 [Add-CSProjectWorkspace](cmdlets-list#add-csprojectworkspace)
 
 **Users and groups**  
-[Add-CSUser](cmdlets-list#add-csuser), [Remove-CSUser](cmdlets-list#remove-csuser)  
+[Add-CSUser](cmdlets-list#add-csuser), [Add-CSGroup](cmdlets-list#add-csgroup), [Remove-CSUser](cmdlets-list#remove-csuser), [Get-CSUserIDByLogin](cmdlets-list#get-csuseridbylogin)  
 
 **Permissions**  
 [Get-CSPermissions](cmdlets-list#get-cspermissions), [Set-CSOwner](cmdlets-list#set-csowner), [Set-CSOwnerGroup](cmdlets-list#set-csownergroup), [Set-CSPublicAccess](cmdlets-list#set-cspublicaccess), [Set-CSAssignedAccess](cmdlets-list#set-csassignedaccess), [Remove-CSAssignedAccess](cmdlets-list#remove-csassignedaccess)  
@@ -104,11 +104,24 @@ Parameters:
 - **CanAdministerUsers** *optional* boolean - whether the new user's login has administer users access enabled
 - **CanAdministerSystem** *optional* boolean - whether the new user's login has system administration access enabled
  
+### Add-CSGroup
+Creates a group
+
+Parameters:
+- **Name** *mandatory* string - name for the new group
+- **LeaderID** *optional* integer - user ID for the group leader
+
 ### Remove-CSUser
 Deletes a user. Can't find a disable function in the API. Can also be used to delete groups.
 
 Parameters:
 - **UserID** *mandatory* integer - the ID of the user
+
+### Get-CSUserIDByLogin
+Returns the user ID for the specified login
+
+Parameters:
+- **Login** *mandatory* string - the user's login name
 
 ### Remove-CSNode
 Deletes most Content Server objects
